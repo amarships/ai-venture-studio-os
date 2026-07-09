@@ -4,6 +4,8 @@ In the AI era, code is becoming commoditized. If your only advantage is "we use 
 
 You must identify and leverage your true unfair advantages.
 
+*Note: This document maps your core starting advantages. To evaluate long-term defensibility, refer to the full `moat-framework.md` and the `defensibility-screen.md`.*
+
 ## The Four Types of Unfair Advantages
 
 ### 1. Proprietary Data
@@ -44,3 +46,5 @@ Summarize your unfair advantages. If you realize you only have "Speed," you must
 | **Domain** | | |
 | **Distribution**| | |
 | **Speed** | | |
+
+Once mapped, run the `python scripts/idea_score.py` tool to see how these initial advantages translate into the 18 specific AI Venture Studio Moats.
